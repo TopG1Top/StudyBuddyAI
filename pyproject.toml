@@ -1,0 +1,19 @@
+[build-system]
+requires=['setuptools>=77.0.0']
+build-backend='setuptools.build_meta'
+
+[project]
+name='studybuddyai'
+version='0.1.0'
+description='Local Flask TF-IDF study tool'
+readme='README.md'
+requires-python='>=3.9'
+license='MIT'
+authors=[{ name='Linhard Zejneli'}]
+dependencies=['Flask>=3.0','scikit-learn>=1.5','numpy>=1.26','scipy>=1.11','pypdf>=4.0','python-docx>=1.1','markdown>=3.6']
+
+[tool.setuptools]
+packages=['app']
+
+[project.scripts]
+studybuddy='app.routes:cli_entry'

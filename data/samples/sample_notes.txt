@@ -1,0 +1,1 @@
+OSI hat 7 Schichten. TCP/IP hat 4 Schichten. IP Adressen sind 4 Oktette. TCP ist zuverlässig, UDP schneller.
